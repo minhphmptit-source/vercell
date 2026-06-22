@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <style>
+        body {
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0F172A;
+            color: white;
+        }
+        .introduction {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 80px;
+            padding-left: 150px;
+            padding-right: 150px;
+        }
+        .introduction-text {
+            width:50%;
+            line-height: 30px;
+        }
+        .heading {
+            line-height: 50px;
+        }
+        .Teams_And_Footer {
+            background: #100A21;
+            padding-left: 150px;
+            padding-right: 150px;
+        }
+        .Frame_members {
+            display: flex;
+            flex-direction: row;
+            gap: 50px;
+        }
+        .Teams_title {
+            padding-top: 30px;
+            padding-bottom: 30px;
+        }
+        .Members {
+            width: 200px;
+            height: 250px;
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+            padding: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20%;
+        }
+        .introduction-image {
+            position: relative;
+        }
+        .frame {
+            position: absolute;
+            top: -20px;
+            left: -20px;
+        }
+        .effect {
+            position: absolute;
+            top: 10px;
+            left: -175px;
+        }
+        .Footer_frame {
+            display: flex;
+            line-height: 30px;
+            justify-content: space-between;
+        }
+        .column {
+            display: flex;
+            flex-direction: column;
+            max-width: 200px;
+        }
+        .column1 {
+            max-width: 300px;
+        }
+        .Studios{
+            text-align: center;
+            padding: 30px;
+            color: rgba(255, 255, 255, 0.5);
+        }
+        a {
+            text-decoration: none;
+            color: rgba(255, 255, 255, 0.5);
+        }
+        p {
+            color: rgba(255, 255, 255, 0.5);
+        }
+        header {
+        background-color: #03011d; 
+        display: flex;             
+        justify-content: space-between; 
+        align-items: center;       
+        padding: 20px 20px;        
+        color: white;
+        position: sticky;
+        top:0;
+        z-index: 10000;
+        }
+
+
+        .logo-box {
+            width: 45px;               
+            height: 45px;              
+            background-color: white;
+            border-radius: 50%;        
+            display: flex;             
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;          
+            border: 2px solid #1797ff; 
+        }
+
+        .logo-box img {
+            width: 90%;                
+            height: auto;
+        }
+
+
+        nav {
+            display: flex;
+            gap: 30px;                 
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #224257;            
+        }
+
+        .auth-group {
+            display: flex;
+            gap: 15px;
+        }
+        #signup {
+            background-color: #1797ff; 
+            color: white;
+            border-radius: 20px;
+            
+            
+        }
+
+        #Login {
+            background-color: transparent; 
+            color: #1797ff;
+            border: 2px solid #1797ff;
+            border-radius: 20px;
+            
+            
+        }  
+        .my-btn{
+            min-width: 70px;
+            padding: 7px 0;      
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s;
+            text-align: center;
+        } 
+        a {
+            text-decoration: none;
+            color: rgba(255, 255, 255, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <!--Header-->
+    <header>
+        <div class="logo-box">
+            <img src="https://raw.githubusercontent.com/minhphmptit-source/baitaplonjs/refs/heads/main/FAQ/gaggle-logo.png" alt="Logo Gaggle">
+        </div>
+
+        <nav>
+            <a href="Gaggle Fun.html">Home</a>
+            <a href="abtus.html">About Us</a>
+            <a href="faq.html">FAQ</a>
+            <a href="khung (1).html">Merch</a>
+        </nav>
+
+        <div class="auth-group">
+            <button id="Login" class="my-btn" >Log in</button>
+            <button id="signup" class="my-btn">Sign up</button>
+        </div>
+    </header>
+    <!--PHẦN GIỚI THIỆU-->
+    <div class="introduction">
+        <div class="introduction-text">
+            <div class="heading"> <h1>We Know Social <br> Gaming!</h1> </div>
+            <p class="normal_text">
+                At Gaggle Studios, we bring people together through play. Our <br> team of industry veterans combines expertise in mobile app <br> development and location-based amusement to create <br> meaningful social gaming experiences.<br><br>
+            We're passionate about designing fun, playable games that <br> forge connections. Whether you're gathering with friends or <br> meeting new people, our innovative experiences transform <br> ordinary moments into extraordinary memories.<br><br>
+            Our mission is simple: create games that bring joy and build <br> communities. We're constantly exploring new frontiers in social <br> gaming to help you discover fresh ways to connect. Join us in our <br> adventure to make the world more playful, one game at a time.
+            </p>
+        </div>
+        <div class="introduction-image">
+            <img src="https://gaggle.fun/assets/images/ggd/create-game.png" width="550px">
+            <img src="https://gaggle.fun/assets/images/decorations/frame-border.png" class="frame">
+            <img src="https://gaggle.fun/assets/images/decorations/salute-mini.svg" class="effect" width="208px" height="268px">
+        </div>
+    </div>
+    <!--Teams-->
+    <div class="Teams_And_Footer">
+        <div class="Teams_title">
+        <h1>Meet our team</h1>
+        <p class="normal_text">Team work makes the dream work.</p>
+        </div>
+        <div class="Frame_members">
+            <div class="Members">
+                <img src="https://firebasestorage.googleapis.com/v0/b/gaggle-staging.appspot.com/o/Web%2FTeamProfileImages%2F-OAZB7-20pxV4TG6FDYi?alt=media&token=9fe38453-f63f-4499-be96-1a41aaafa9d2" width="150px"><br>
+                <b>Do Doan Minh Nhat</b><br> 
+                <p class="normal_text">About Us&FAQ</p>
+            </div>
+            <div class="Members">
+                <img src="https://firebasestorage.googleapis.com/v0/b/gaggle-staging.appspot.com/o/Web%2FTeamProfileImages%2F-OAZCGyUaE7ggsTDowBn?alt=media&token=7cf7e248-29ed-4444-8382-c0f66b2e12d2" width="150px"><br>
+                <b>Pham Quang Minh</b><br>
+                <p class="normal_text">Log in&Homepage</p>
+            </div>
+            <div class="Members">
+                <img src="https://firebasestorage.googleapis.com/v0/b/gaggle-staging.appspot.com/o/Web%2FTeamProfileImages%2F-OAZCt6t2b8toGGQwaZt?alt=media&token=f3a14fb7-1f55-4e98-80b4-5edd4e01f5e7" width="150px"><br>
+                <b>Nguyen Van Da</b><br>
+                <p class="normal_text">Other Games</p>
+            </div>
+        </div>
+        <br><br><br><br> 
+        <hr width="100%">
+    <!--Footer-->
+        <div class="Footer_frame">
+            <div class="column1">
+                <h4>Gaggle Studios</h4>
+                <p>We make games that connect people. Focusing on communication as a core mechanic, we aim to change the way we play together forever.</p>
+            </div>
+            <div class="column">
+                <h4>Games</h4>
+                <a href="#">Goose Goose Duck</a>
+                <a href="#">7 Minutes In Hell</a>
+                <a href="#">Coming Soon</a>
+            </div>
+            <div class="column">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Support</a>
+                <a href="#">FAQ</a>
+            </div>
+            <div class="column">
+                <h4>Resources</h4>
+                <a href="#">Merch</a>
+                <a href="#">Press Kit</a>
+                <a href="#">Terms&conditions</a>
+            </div>
+            <div class="column">
+                <h4>Stay in touch</h4>
+                <div class="Social">
+                    <a href="https://discord.com/invite/gaggle"><img src="https://gaggle.fun/assets/images/ggd/home/ggd-web-ico-socials-discord.svg" width="45px" height="45px" ></a>
+                    <a href="https://x.com/gaggle_fun"><img src="https://gaggle.fun/assets/images/ggd/home/ggd-web-ico-socials-x.svg" width="45px" height="45px"></a>
+                    <a href="https://www.youtube.com/@GaggleStudios"><img src="https://gaggle.fun/assets/images/ggd/home/ggd-web-ico-socials-youtube.svg" height="45px" width="45px" ></a>
+                    <a href="https://www.tiktok.com/@gagglestudios"><img src="https://gaggle.fun/assets/images/ggd/home/ggd-web-ico-socials-tiktok.svg" width="45px" height="45px" ></a>
+                    <a href="https://www.instagram.com/gagglestudios"><img src="https://gaggle.fun/assets/images/ggd/home/ggd-web-ico-socials-instagram.svg" width="45px" height="45px" ></a>
+                </div>
+            </div>
+        </div>
+        <div class="Studios">
+            ©2026 Gaggle Studios, Inc. All rights reserved.<br>
+Privacy Policy . Terms of use
+        </div>
+    </div>
+<script>
+    document.getElementById("Login").addEventListener("click", function() {
+    window.location.href = "login.html";
+});
+
+document.getElementById("signup").addEventListener("click", function() {
+    window.location.href = "signup.html";
+});
+</script>
+</body>
+</html>
